@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1639996371879985157",
+    "conversation_id": "2130976046103363613",
+    "created_at": "2026-12-11T19:17:35.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T20:17:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131468456713445436"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2129982810874425344",
+          "start": 0,
+          "username": "HimenoNanajfl5_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131468456713445436",
+    "in_reply_to_user_id": "2129982810874425344",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130976046103363613",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HimenoNanajfl5_ ymsf：湮灭算符"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1639996371879985157",
+        "conversation_id": "2130976046103363613",
+        "created_at": "2026-12-11T19:17:35.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T20:17:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131468456713445436"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2129982810874425344",
+              "start": 0,
+              "username": "HimenoNanajfl5_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131468456713445436",
+        "in_reply_to_user_id": "2129982810874425344",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130976046103363613",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HimenoNanajfl5_ ymsf：湮灭算符"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2129982810874425344",
+        "conversation_id": "2130976046103363613",
+        "created_at": "2026-12-10T10:40:55.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T11:40:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130976046103363613"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/suicide_chan31…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/suicide_chan316/status/2130904344606511607",
+              "start": 10,
+              "url": "https://t.co/2hSs2c0ekD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130976046103363613",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 553,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130904344606511607",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "snpt：屎尿屁汤 https://t.co/2hSs2c0ekD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-03-26T14:23:40.000Z",
+        "description": "Per Aspera Ad Astra",
+        "id": "1639996371879985157",
+        "is_identity_verified": false,
+        "location": "Laniakea Supercluster ",
+        "most_recent_tweet_id": "2131468456713445436",
+        "name": "*⁂汐渋鈴蘭⁂*.･ﾟﾟ",
+        "pinned_tweet_id": "1835705937086333243",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1639996371879985157/1701369457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053522922648776704/qB9xPTfk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 576,
+          "like_count": 27266,
+          "listed_count": 2,
+          "media_count": 1237,
+          "tweet_count": 11364
+        },
+        "url": "",
+        "username": "SupernovaLLan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-07T16:56:18.000Z",
+        "description": "我是菜菜，大号@hujisheng05 坠机申诉中｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识💖｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 7,
+                "username": "hujisheng05"
+              }
+            ]
+          }
+        },
+        "id": "2129982810874425344",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2131396052301558237",
+        "name": "菜菜警官7.0",
+        "pinned_tweet_id": "2129992193343705116",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2129982810874425344/1796663456",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129987029102628864/58Bl9aXJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 349,
+          "following_count": 272,
+          "like_count": 673,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 128
+        },
+        "url": "",
+        "username": "HimenoNanajfl5_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

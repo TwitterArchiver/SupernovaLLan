@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1639996371879985157",
+    "conversation_id": "2106480287467376719",
+    "created_at": "2026-10-04T19:12:52.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T20:12:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106824895875436797"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1858727254345281536",
+          "start": 0,
+          "username": "NNNullptr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106824895875436797",
+    "in_reply_to_user_id": "1858727254345281536",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106480287467376719",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NNNullptr 不得了不得了🙀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1858,
+        "media_key": "3_2106480256345661440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTu4oe3bYAAwDHh.jpg",
+        "width": 2500
+      },
+      {
+        "height": 1858,
+        "media_key": "3_2106480265187217408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTu4o_za0AAM-6i.jpg",
+        "width": 2500
+      },
+      {
+        "height": 1858,
+        "media_key": "3_2106480273273896960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTu4pd7bwAA-pl_.jpg",
+        "width": 2500
+      },
+      {
+        "height": 1858,
+        "media_key": "3_2106480281071108096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTu4p6-bwAAwOKT.jpg",
+        "width": 2500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1639996371879985157",
+        "conversation_id": "2106480287467376719",
+        "created_at": "2026-10-04T19:12:52.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T20:12:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106824895875436797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1858727254345281536",
+              "start": 0,
+              "username": "NNNullptr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106824895875436797",
+        "in_reply_to_user_id": "1858727254345281536",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106480287467376719",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NNNullptr 不得了不得了🙀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106480256345661440",
+            "3_2106480265187217408",
+            "3_2106480273273896960",
+            "3_2106480281071108096"
+          ]
+        },
+        "author_id": "1858727254345281536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106480287467376719",
+        "created_at": "2026-10-03T20:23:31.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T21:23:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106480287467376719"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ov6Z0qo0Y0",
+              "end": 36,
+              "expanded_url": "https://x.com/NNNullptr/status/2106480287467376719/photo/1",
+              "media_key": "3_2106480256345661440",
+              "start": 13,
+              "url": "https://t.co/ov6Z0qo0Y0"
+            },
+            {
+              "display_url": "pic.x.com/ov6Z0qo0Y0",
+              "end": 36,
+              "expanded_url": "https://x.com/NNNullptr/status/2106480287467376719/photo/1",
+              "media_key": "3_2106480265187217408",
+              "start": 13,
+              "url": "https://t.co/ov6Z0qo0Y0"
+            },
+            {
+              "display_url": "pic.x.com/ov6Z0qo0Y0",
+              "end": 36,
+              "expanded_url": "https://x.com/NNNullptr/status/2106480287467376719/photo/1",
+              "media_key": "3_2106480273273896960",
+              "start": 13,
+              "url": "https://t.co/ov6Z0qo0Y0"
+            },
+            {
+              "display_url": "pic.x.com/ov6Z0qo0Y0",
+              "end": 36,
+              "expanded_url": "https://x.com/NNNullptr/status/2106480287467376719/photo/1",
+              "media_key": "3_2106480281071108096",
+              "start": 13,
+              "url": "https://t.co/ov6Z0qo0Y0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106480287467376719",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106480256345661440"
+          },
+          {
+            "media_key": "3_2106480265187217408"
+          },
+          {
+            "media_key": "3_2106480273273896960"
+          },
+          {
+            "media_key": "3_2106480281071108096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 715,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我设计的甜品屋🌚做了好久 https://t.co/ov6Z0qo0Y0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-03-26T14:23:40.000Z",
+        "description": "自测自介什么的挂去置顶评论区了嗯丨科幻爱好-远视主义-Per Aspera Ad Astra丨已戒o丨最近很迷生化药理学习中",
+        "id": "1639996371879985157",
+        "is_identity_verified": false,
+        "location": "Laniakea Supercluster ",
+        "most_recent_tweet_id": "2106824895875436797",
+        "name": "*⁂汐渋鈴蘭⁂*.･ﾟﾟ",
+        "pinned_tweet_id": "1835705937086333243",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1639996371879985157/1701369457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053522922648776704/qB9xPTfk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 595,
+          "like_count": 27249,
+          "listed_count": 2,
+          "media_count": 1235,
+          "tweet_count": 11349
+        },
+        "url": "",
+        "username": "SupernovaLLan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-19T04:21:36.000Z",
+        "description": "一个捉摸不透的用户，小南的第四个号了，不上网的时候都在学习ᯇᴗᯇ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xnmoe.com",
+                "end": 23,
+                "expanded_url": "https://xnmoe.com",
+                "start": 0,
+                "url": "https://t.co/oD12ccH5xE"
+              }
+            ]
+          }
+        },
+        "id": "1858727254345281536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106784990797418851",
+        "name": "🍄NNNullptr",
+        "pinned_tweet_id": "2037231505140036057",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1858727254345281536/1774548658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037230836576399360/UrDr4O-6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1326,
+          "following_count": 195,
+          "like_count": 9225,
+          "listed_count": 1,
+          "media_count": 93,
+          "tweet_count": 1676
+        },
+        "url": "https://t.co/oD12ccH5xE",
+        "username": "NNNullptr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1639996371879985157",
+    "conversation_id": "2121246704053948833",
+    "created_at": "2026-12-07T03:27:28.000Z",
+    "display_text_range": [
+      13,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T04:27:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129779799879266714"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2108201065019789312",
+          "start": 0,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129779799879266714",
+    "in_reply_to_user_id": "2108201065019789312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121246704053948833",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hujisheng05 那是被大果哽住喉咙的感觉吗🤔"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 41024,
+        "height": 720,
+        "media_key": "13_2121246607513665538",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121246607513665538/img/oLkOIQsPiTxIVeey.jpg",
+        "public_metrics": {
+          "view_count": 33638
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121246607513665538/vid/avc1/480x270/Q9RDLy8bJO8EU9Jb.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121246607513665538/vid/avc1/640x360/Pcdq4lk_WGgtlLbR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121246607513665538/vid/avc1/1280x720/94ohciHMg1fFEaE9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121246607513665538/pl/fVhiyW9elCDt3Evz.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 2765,
+        "media_key": "3_2121246689822642176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAuoCPaEAAro2J.jpg",
+        "width": 3687
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1639996371879985157",
+        "conversation_id": "2121246704053948833",
+        "created_at": "2026-12-07T03:27:28.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T04:27:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129779799879266714"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108201065019789312",
+              "start": 0,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129779799879266714",
+        "in_reply_to_user_id": "2108201065019789312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121246704053948833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujisheng05 那是被大果哽住喉咙的感觉吗🤔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121246607513665538",
+            "3_2121246689822642176"
+          ]
+        },
+        "author_id": "2108201065019789312",
+        "conversation_id": "2121246704053948833",
+        "created_at": "2026-11-13T14:19:59.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:19:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121246704053948833"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 46,
+              "tag": "drugtwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FZFzHSoCVz",
+              "end": 78,
+              "expanded_url": "https://x.com/hujisheng05/status/2121246704053948833/video/1",
+              "media_key": "13_2121246607513665538",
+              "start": 55,
+              "url": "https://t.co/FZFzHSoCVz"
+            },
+            {
+              "display_url": "pic.x.com/FZFzHSoCVz",
+              "end": 78,
+              "expanded_url": "https://x.com/hujisheng05/status/2121246704053948833/photo/2",
+              "media_key": "3_2121246689822642176",
+              "start": 55,
+              "url": "https://t.co/FZFzHSoCVz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121246704053948833",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121246607513665538"
+          },
+          {
+            "media_key": "3_2121246689822642176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 51585,
+          "like_count": 148,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "45mg1161。\n我吸这个1161咽不了口水，也说不了话，有没有人能告诉我这是正常的吗？\n#drugtwt https://t.co/FZFzHSoCVz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-03-26T14:23:40.000Z",
+        "description": "Per Aspera Ad Astra",
+        "id": "1639996371879985157",
+        "is_identity_verified": false,
+        "location": "Laniakea Supercluster ",
+        "most_recent_tweet_id": "2129779799879266714",
+        "name": "*⁂汐渋鈴蘭⁂*.･ﾟﾟ",
+        "pinned_tweet_id": "1835705937086333243",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1639996371879985157/1701369457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053522922648776704/qB9xPTfk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 368,
+          "following_count": 578,
+          "like_count": 27266,
+          "listed_count": 2,
+          "media_count": 1237,
+          "tweet_count": 11358
+        },
+        "url": "",
+        "username": "SupernovaLLan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T14:22:25.000Z",
+        "description": "我是菜菜 主号@nanahime1cpc 又被封了 夺舍了槲寄生老师🥹寻回互关中｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识｜直fo是喜欢你。｜灵魂相伴@kurokisama_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "nanahime1cpc"
+              },
+              {
+                "end": 108,
+                "start": 93,
+                "username": "kurokisama_TvT"
+              }
+            ]
+          }
+        },
+        "id": "2108201065019789312",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2129686997740716210",
+        "name": "菜菜警官6.0（夺舍版）",
+        "pinned_tweet_id": "2121246704053948833",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108201065019789312/1795524952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 826,
+          "following_count": 520,
+          "like_count": 4962,
+          "listed_count": 2,
+          "media_count": 66,
+          "tweet_count": 1116
+        },
+        "url": "",
+        "username": "hujisheng05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
